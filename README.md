@@ -14,6 +14,7 @@
 
 - Estudiante de Ingeniería en Desarrollo de Software en la Universidad Tecnológica de Tecámac (México).
 - Desarrollo full stack con **TypeScript, React, Next.js, NestJS y Node.js**, y apps Android nativas con **Kotlin**.
+- 🏆 2 hackatones: **Bécalos** (Centinela, agente de IA para mantenimiento de flotas) y **Nerdearla 2026** (EIRA).
 - Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura con Docker y la nube.
 - **Disponible para proyectos freelance y prácticas profesionales.**
 
@@ -24,6 +25,7 @@
 | **[Sistema 911 · CAD](https://github.com/MaresDevOps/Sistema-911)** | Plataforma de despacho de emergencias: llamadas SIP/WebRTC en la consola, incidentes, mapa táctico, unidades y eventos en tiempo real. | NestJS · React · TypeScript · PostgreSQL/PostGIS · Socket.IO · Asterisk · Docker |
 | **[Unidades 911](https://github.com/MaresDevOps/unidades-911)** | App Android para ambulancias y patrullas: recibe despachos, cambia estados y envía GPS cada ~20 s. | Kotlin · Material 3 · Socket.IO · osmdroid |
 | **[EIRA · Resultados médicos](https://github.com/MaresDevOps/eira-resultados)** | Entrega segura de resultados de laboratorio con OTP, roles, cifrado AES-256 y bitácora. Hackatón Nerdearla 2026. | Next.js · TypeScript · Prisma · Docker · AWS |
+| **[Centinela · IA de mantenimiento](https://github.com/MaresDevOps/Agente-IA-mantenimiento)** | Agente de IA para reportar y analizar por chat el estado de las unidades de una flota. Hackatón Bécalos. | JavaScript · n8n · IA |
 | **[Tienda de piezas de PC](https://github.com/MaresDevOps/sistema-piezas)** · [demo](https://maresdevops.github.io/sistema-piezas/) | E-commerce con carrito, armador de PC, rastreo de pedidos y panel de administración. | React · Vite · Tailwind · Firebase |
 | **[Sistema Gym](https://github.com/MaresDevOps/Sistema-Gym)** | Gestión de miembros, membresías, ingresos y reportes en Excel/PDF. | PHP · MySQL · JavaScript · Chart.js |
 | **[App-Fit](https://github.com/MaresDevOps/App-Fit)** | App móvil de rutinas de ejercicio personalizadas. | React Native · Expo · TypeScript |
