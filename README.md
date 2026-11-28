@@ -10,6 +10,8 @@ Construyo páginas web, sistemas administrativos y apps móviles que resuelven p
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
+| [Sistema 911 · CAD](https://github.com/MaresDevOps/Sistema-911) | Despacho de emergencias: incidentes, unidades, mapa táctico, telefonía SIP/WebRTC y tiempo real | NestJS, React, TypeScript, PostgreSQL/PostGIS, Socket.IO, Asterisk, Docker |
+| [Unidades 911 (Android)](https://github.com/MaresDevOps/unidades-911) | App para ambulancias y patrullas: recibe despachos, cambia estados y envía GPS en tiempo real | Kotlin, Material 3, Socket.IO, osmdroid |
 | [EIRA · Resultados médicos](https://github.com/MaresDevOps/eira-resultados) | Entrega segura de resultados de Papanicolaou con OTP, roles y bitácora (Hackatón Nerdearla 2026) | Next.js, TypeScript, Prisma, PostgreSQL, Docker, AWS |
 | [Tienda de piezas de PC](https://github.com/MaresDevOps/sistema-piezas) · [demo](https://maresdevops.github.io/sistema-piezas/) | E-commerce con carrito, armador de PC, rastreo y panel admin | React, Vite, Tailwind, Firebase |
 | [Sistema Gym](https://github.com/MaresDevOps/Sistema-Gym) | Miembros, membresías, ingresos y reportes Excel/PDF | PHP, MySQL, JavaScript, Chart.js |
@@ -28,6 +30,8 @@ Construyo páginas web, sistemas administrativos y apps móviles que resuelven p
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
