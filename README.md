@@ -62,8 +62,12 @@
 ## Estadísticas
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MaresDevOps&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MaresDevOps&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="Estadísticas de GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaresDevOps&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+</div>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=MaresDevOps&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:22d3ee&height=100&section=footer" width="100%" alt="" />
