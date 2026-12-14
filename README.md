@@ -14,7 +14,9 @@
 
 - Estudiante de Ingeniería en Desarrollo de Software en la Universidad Tecnológica de Tecámac (México).
 - Desarrollo full stack con **TypeScript, React, Next.js, NestJS y Node.js**, y apps Android nativas con **Kotlin**.
-- 🏆 2 hackatones: **Bécalos** (Centinela, agente de IA para mantenimiento de flotas) y **Nerdearla 2026** (EIRA).
+- 🥈 **2.º lugar en el Hackatón Bécalos Traxión Tech Challenge** (DEV.F, Bécalos y Fundación Traxión) con **RutaClara**.
+- 🏆 Más hackatones: **Bécalos** (Centinela), **Nerdearla 2026** (EIRA) y **DevFest CDMX 2026** (Alerta Clara).
+- ☁️ Autor de un [artículo en AWS Builder Center](https://builder.aws.com/content/3MwtXSfDLafIz9OdlKcz2rgyDup/how-i-deployed-a-911-dispatch-system-on-amazon-ec2-with-docker-compose-and-https) sobre cómo desplegué el Sistema 911 en Amazon EC2 con Docker Compose y HTTPS.
 - Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura con Docker y la nube.
 - **Disponible para proyectos freelance y prácticas profesionales.**
 
@@ -22,12 +24,16 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **[RutaClara](https://github.com/MaresDevOps/rutaclara)** · [demo](https://maresdevops.github.io/rutaclara/) | 🥈 2.º lugar Hackatón Bécalos Traxión. Planea rutas de transporte de personal y carga multimodal: un motor de reglas decide paradas, flota y horarios; la IA interpreta y explica. | React · TypeScript · Vite · Leaflet · OSRM · AWS Lambda · Gemini / Bedrock |
+| **[HumanKey](https://github.com/MaresDevOps/humankey)** · [demo](https://d152dfou0habul.cloudfront.net) | Agentes de IA que compran dentro de límites firmados con una tarjeta Tangem (EIP-712); un guardián Gemini detecta prompt injection y voces clonadas. | React · Node.js · AWS Lambda · DynamoDB · Gemini · WalletConnect |
+| **[Alerta Clara](https://github.com/MaresDevOps/alerta-clara)** · [demo](https://alerta-clara.vercel.app) | Reporte de emergencias por audio, foto o texto: Gemini clasifica la urgencia y el operador ve todo en un mapa en vivo. DevFest CDMX 2026, datos ficticios. | Next.js · React · TypeScript · Gemini · Leaflet · Vitest |
 | **[Sistema 911 · CAD](https://github.com/MaresDevOps/Sistema-911)** | Plataforma de despacho de emergencias: llamadas SIP/WebRTC en la consola, incidentes, mapa táctico, unidades y eventos en tiempo real. | NestJS · React · TypeScript · PostgreSQL/PostGIS · Socket.IO · Asterisk · Docker |
 | **[Unidades 911](https://github.com/MaresDevOps/unidades-911)** | App Android para ambulancias y patrullas: recibe despachos, cambia estados y envía GPS cada ~20 s. | Kotlin · Material 3 · Socket.IO · osmdroid |
 | **[EIRA · Resultados médicos](https://github.com/MaresDevOps/eira-resultados)** | Entrega segura de resultados de laboratorio con OTP, roles, cifrado AES-256 y bitácora. Hackatón Nerdearla 2026. | Next.js · TypeScript · Prisma · Docker · AWS |
 | **[Centinela · IA de mantenimiento](https://github.com/MaresDevOps/Agente-IA-mantenimiento)** | Agente de IA para reportar y analizar por chat el estado de las unidades de una flota. Hackatón Bécalos. | JavaScript · n8n · IA |
 | **[Tienda de piezas de PC](https://github.com/MaresDevOps/sistema-piezas)** · [demo](https://maresdevops.github.io/sistema-piezas/) | E-commerce con carrito, armador de PC, rastreo de pedidos y panel de administración. | React · Vite · Tailwind · Firebase |
 | **[Sistema Gym](https://github.com/MaresDevOps/Sistema-Gym)** | Gestión de miembros, membresías, ingresos y reportes en Excel/PDF. | PHP · MySQL · JavaScript · Chart.js |
+| **[CodeZero · Programación desde 0](https://github.com/MaresDevOps/curso-programacion-desde-0)** · [demo](https://maresdevops.github.io/curso-programacion-desde-0/) | Plataforma de un curso de programación desde cero: login de estudiante y profesor, evaluador de pseudocódigo y editor de diagramas de flujo. | JavaScript · HTML/CSS · Supabase |
 | **[App-Fit](https://github.com/MaresDevOps/App-Fit)** | App móvil de rutinas de ejercicio personalizadas. | React Native · Expo · TypeScript |
 
 ## Tecnologías
@@ -53,9 +59,15 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
+**IA**
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
 **Infraestructura**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
