@@ -15,7 +15,7 @@
 - Estudiante de Ingeniería en Desarrollo de Software en la Universidad Tecnológica de Tecámac (México).
 - Desarrollo full stack con **TypeScript, React, Next.js, NestJS y Node.js**, y apps Android nativas con **Kotlin**.
 - 🥈 **2.º lugar en el Hackatón Bécalos Traxión Tech Challenge** (DEV.F, Bécalos y Fundación Traxión) con **RutaClara**.
-- 🏆 Más hackatones: **Bécalos** (Centinela), **Nerdearla 2026** (EIRA) y **DevFest CDMX 2026** (Alerta Clara).
+- 🏆 Más hackatones: **Bécalos** (Centinela), **Nerdearla 2026** (EIRA) y **DevFest CDMX 2026** (HumanKey).
 - ☁️ Autor de un [artículo en AWS Builder Center](https://builder.aws.com/content/3MwtXSfDLafIz9OdlKcz2rgyDup/how-i-deployed-a-911-dispatch-system-on-amazon-ec2-with-docker-compose-and-https) sobre cómo desplegué el Sistema 911 en Amazon EC2 con Docker Compose y HTTPS.
 - Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura con Docker y la nube.
 - **Disponible para proyectos freelance y prácticas profesionales.**
@@ -25,8 +25,8 @@
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | **[RutaClara](https://github.com/MaresDevOps/rutaclara)** · [demo](https://maresdevops.github.io/rutaclara/) | 🥈 2.º lugar Hackatón Bécalos Traxión. Planea rutas de transporte de personal y carga multimodal: un motor de reglas decide paradas, flota y horarios; la IA interpreta y explica. | React · TypeScript · Vite · Leaflet · OSRM · AWS Lambda · Gemini / Bedrock |
-| **[HumanKey](https://github.com/MaresDevOps/humankey)** · [demo](https://d152dfou0habul.cloudfront.net) | Agentes de IA que compran dentro de límites firmados con una tarjeta Tangem (EIP-712); un guardián Gemini detecta prompt injection y voces clonadas. | React · Node.js · AWS Lambda · DynamoDB · Gemini · WalletConnect |
-| **[Alerta Clara](https://github.com/MaresDevOps/alerta-clara)** · [demo](https://alerta-clara.vercel.app) | Reporte de emergencias por audio, foto o texto: Gemini clasifica la urgencia y el operador ve todo en un mapa en vivo. DevFest CDMX 2026, datos ficticios. | Next.js · React · TypeScript · Gemini · Leaflet · Vitest |
+| **[HumanKey](https://github.com/MaresDevOps/humankey)** · [demo](https://d152dfou0habul.cloudfront.net) | Agentes de IA que compran dentro de límites firmados con una tarjeta Tangem (EIP-712); un guardián Gemini detecta prompt injection y voces clonadas. Hackatón DevFest CDMX 2026. | React · Node.js · AWS Lambda · DynamoDB · Gemini · WalletConnect |
+| **[Alerta Clara](https://github.com/MaresDevOps/alerta-clara)** · [demo](https://alerta-clara.vercel.app) | Reporte de emergencias por audio, foto o texto: Gemini clasifica la urgencia y el operador ve todo en un mapa en vivo. Demo con datos ficticios. | Next.js · React · TypeScript · Gemini · Leaflet · Vitest |
 | **[Sistema 911 · CAD](https://github.com/MaresDevOps/Sistema-911)** | Plataforma de despacho de emergencias: llamadas SIP/WebRTC en la consola, incidentes, mapa táctico, unidades y eventos en tiempo real. | NestJS · React · TypeScript · PostgreSQL/PostGIS · Socket.IO · Asterisk · Docker |
 | **[Unidades 911](https://github.com/MaresDevOps/unidades-911)** | App Android para ambulancias y patrullas: recibe despachos, cambia estados y envía GPS cada ~20 s. | Kotlin · Material 3 · Socket.IO · osmdroid |
 | **[EIRA · Resultados médicos](https://github.com/MaresDevOps/eira-resultados)** | Entrega segura de resultados de laboratorio con OTP, roles, cifrado AES-256 y bitácora. Hackatón Nerdearla 2026. | Next.js · TypeScript · Prisma · Docker · AWS |
