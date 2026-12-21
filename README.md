@@ -6,6 +6,7 @@
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-maresdevops.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://maresdevops.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge%20Mares-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorge-mares-212625414/)
+[![Credly](https://img.shields.io/badge/Credly-Insignias%20GCP-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/jorge-mares-uttec)
 [![Email](https://img.shields.io/badge/Email-maresj1411%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maresj1411@gmail.com)
 
 </div>
@@ -17,6 +18,7 @@
 - 🥈 **2.º lugar en el Hackatón Bécalos Traxión Tech Challenge** (DEV.F, Bécalos y Fundación Traxión) con **RutaClara**.
 - 🏆 Más hackatones: **Bécalos** (Centinela), **Nerdearla 2026** (EIRA) y **DevFest CDMX 2026** (HumanKey).
 - ☁️ Autor de un [artículo en AWS Builder Center](https://builder.aws.com/content/3MwtXSfDLafIz9OdlKcz2rgyDup/how-i-deployed-a-911-dispatch-system-on-amazon-ec2-with-docker-compose-and-https) sobre cómo desplegué el Sistema 911 en Amazon EC2 con Docker Compose y HTTPS.
+- 🎖️ **Google Cloud Skill Badges** ([Credly](https://www.credly.com/users/jorge-mares-uttec)): [Manage Kubernetes in Google Cloud (Intermediate)](https://www.credly.com/badges/8d241d64-0572-4617-b012-7d8ca9bf3f75/public_url), [Implement Load Balancing on Compute Engine](https://www.credly.com/badges/3ea3cf7d-c9b8-4036-b394-90d1e09ceda4/public_url) y [The Basics of Google Cloud Compute](https://www.credly.com/badges/4612d2fd-e2d2-4f23-bda9-ab111fc4f354/public_url).
 - Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura con Docker y la nube.
 - **Disponible para proyectos freelance y prácticas profesionales.**
 
@@ -66,6 +68,8 @@
 
 **Infraestructura**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
